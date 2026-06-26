@@ -1,0 +1,31 @@
+qid,question,gold,pipe_pred,manual_pred,em_pipe,f1_pipe,em_manual,f1_manual
+NEWS_0258_Q2,what is her dream?,to build 500 play parks in,to build 500 play parks in her native Russia,to build 500 play parks in her native Russia,0,0.8,0,0.8
+NEWS_0929_Q2,what Sports announcers use Twitter to share behind-the-scenes?,Kenny Smith,Eleven members of the network's broadcast team,,0,0.0,0,0.0
+NEWS_0816_Q5,What will the experts do?,give you tips on how,give you tips on how to live longer,give you tips on how to live longer,0,0.7692,0,0.7692
+NEWS_0490_Q2,Is Sandler's character like him?,have little in common.,he and his character have little in common,he and his character have little in common,0,0.6667,0,0.6667
+NEWS_0598_Q4,Who is Obama trying to win over in S. Carolina?,black vote,Hillary Clinton,Hillary Clinton,0,0.0,0,0.0
+NEWS_0143_Q5,When will the suspect appear?,November 1,November 1,November 1,1,1.0,1,1.0
+NEWS_0856_Q3,what is a celebrity chaser?,paparazzi.,paparazzi,paparazzi,1,1.0,1,1.0
+NEWS_0504_Q5,What medication made her react this way?,Goodman did not disclose,Winehouse's medication,Winehouse's medication,0,0.0,0,0.0
+NEWS_0488_Q5,Dr. Conrad Murray was the doctor of which superstar?,"Michael Jackson,",Michael Jackson,Michael Jackson,1,1.0,1,1.0
+NEWS_0875_Q1,Who won Oscar and also director of The Old Vic in London?,Kevin Spacey,Kevin Spacey,Kevin Spacey,1,1.0,1,1.0
+NEWS_0029_Q3,what he want from Obama?,"craft a wide-ranging stimulus package,",a wide-ranging stimulus package,a wide-ranging stimulus package,0,0.8571,0,0.8571
+NEWS_0403_Q5,Vic Armstrong stunt doubled in which series of movies?,Indiana Jones films,Live and Let Die,,0,0.0,0,0.0
+NEWS_0982_Q4,When did Luciano Pavarotti die?,Thursday,Thursday,Thursday,1,1.0,1,1.0
+NEWS_0916_Q5,what kind of music does he play,classical,philharmonic,,0,0.0,0,0.0
+NEWS_0554_Q1,what target vitamin Injections?,a particular health ailment or beauty concern.,health ailment or beauty concern,,0,0.9091,0,0.0
+NEWS_0458_Q1,Who suffers cardiac arrest at home?,"Jackson,",Michael Jackson,Michael Jackson,0,0.6667,0,0.6667
+NEWS_0062_Q2,What group was she lead singer for?,Trick Pony.,Trick Pony,Trick Pony,1,1.0,1,1.0
+NEWS_0444_Q3,Who is guily of murder?,Hisham Talaat Moustafa and,Suzanne Tamim,"Suzanne Tamim was found dead in her Dubai apartment in July. The case, with its high-profile victim and defendant, has captivated Egypt and the region. A judge convicted and sentenced to death real estate mogul Hisham Talaat Moustafa",0,0.0,0,0.2051
+NEWS_0812_Q2,What does the BBC say?,no one works for the Persian service inside Iran,no one works for the Persian service inside Iran,no one works for the Persian service inside Iran,1,1.0,1,1.0
+NEWS_0114_Q3,How much was spent on movie tickets?,"$14,140","$14,140","$792,022",1,1.0,0,0.0
+NEWS_0397_Q1,"Who believes Colton Harris-Moore may be stealing, crash-landing small planes?",Police,Wallace,"SEATTLE, Washington (CNN)",0,0.0,0,0.0
+NEWS_0906_Q3,What provides more option to actors than ever?,"independent films and television,",independent films and television,,1,1.0,0,0.0
+NEWS_0243_Q1,what have forty four states done,"offering incentives in hopes of attracting projects that will help their economies,",invested more than $521 million,,0,0.0,0,0.0
+NEWS_0620_Q4,When was the Metallica concert?,Saturday night.,Saturday night,Saturday night,1,1.0,1,1.0
+NEWS_0307_Q2,what was she known for,her role as Julia Sugarbaker,her role as Julia Sugarbaker,,1,1.0,0,0.0
+NEWS_0345_Q5,What is the theme on Google?,Halloween,Halloween,,1,1.0,0,0.0
+NEWS_0252_Q5,When did Coleman suffer a brain hemorrhage?,Wednesday evening,Wednesday evening,,1,1.0,0,0.0
+NEWS_0782_Q3,Who will be hosting the event?,Michael Caine,Michael Caine and Scarlett Johansson,Michael Caine and Scarlett Johansson,0,0.5714,0,0.5714
+NEWS_0306_Q4,How many other women did Hudson beat out for a certain role?,almost 800,almost 800,,1,1.0,0,0.0
+NEWS_0040_Q5,What is the name of Goodle's phone service?,Google Voice,Thursday,Thursday,0,0.0,0,0.0
