@@ -1,0 +1,6 @@
+{
+  "em": 0.474,
+  "f1": 0.6118,
+  "n": 1000,
+  "model": "deepset/roberta-base-squad2"
+}
